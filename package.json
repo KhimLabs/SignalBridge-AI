@@ -1,0 +1,16 @@
+{
+  "name": "signalbridge-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/build.mjs --dev && node scripts/serve.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node --test --test-isolation=none",
+    "test:normalization": "node --experimental-vm-modules --disable-warning=ExperimentalWarning --test --test-isolation=none checks/normalization.mjs checks/multilingual.mjs test/rewrite.test.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}
